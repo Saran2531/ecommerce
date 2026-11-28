@@ -1,0 +1,6 @@
+{
+  "name": "CodeAlpha E-Commerce Store",
+  "description": "A full-stack e-commerce web application with MongoDB, Express, React, Node.js, JWT authentication, cart, checkout, and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
